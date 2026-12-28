@@ -74,7 +74,17 @@ I enjoy learning new technologies.
 
 Currently working as a freelance developer.
 
-Simplicity is best.
+
+
+"Small is beautiful."
+
+— (Mike Gancarz, The UNIX Philosophy)
+
+
+"Keep it simple."
+
+(KISS 원칙 — Keep It Simple, Stupid)
+
 
 "Talk is cheap. Show me the code!"
 
