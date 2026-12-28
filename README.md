@@ -77,6 +77,7 @@ Currently working as a freelance developer.
 Simplicity is best.
 
 "Talk is cheap. Show me the code!"
+
 — Linus Torvalds
  
  
