@@ -71,6 +71,7 @@ GitHub readme stats comes with several built-in themes
 ## About Me
 
 I enjoy learning new technologies.
+
 Currently working as a freelance developer.
 
 Simplicity is best.
