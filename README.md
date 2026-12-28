@@ -70,13 +70,13 @@ GitHub readme stats comes with several built-in themes
 
 ## About Me
 
-I like to learn new technologies   
-Currently working as a freelancer developer  
+I enjoy learning new technologies.
+Currently working as a freelance developer.
 
-Simple is best
+Simplicity is best.
 
-Talk is cheap. Show me the code!  
- --- Linus Torvalds
+"Talk is cheap. Show me the code!"
+— Linus Torvalds
  
  
  [![Gmail Badge](https://img.shields.io/badge/-devsunset@gmail.com-BB001B?style=flat&logo=Gmail&logoColor=white&link=mailto:devsunset@gmail.com)](mailto:devsunset@gmail.com)
