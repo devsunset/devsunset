@@ -70,25 +70,20 @@ GitHub readme stats comes with several built-in themes
 
 ## About Me
 
-I enjoy learning new technologies.
+I enjoy learning new technologies.  
 
 Currently working as a freelance developer.
 
+> **"Small is beautiful."**  
+> <sub>— Mike Gancarz, *The UNIX Philosophy*</sub>
 
+> **"Keep it simple."**  
+> <sub>— KISS 원칙 (*Keep It Simple, Stupid*)</sub>
 
-"Small is beautiful."
+> **"Talk is cheap. Show me the code!"**  
+> <sub>— Linus Torvalds</sub>
 
-— (Mike Gancarz, The UNIX Philosophy)
-
-
-"Keep it simple."
-
-(KISS 원칙 — Keep It Simple, Stupid)
-
-
-"Talk is cheap. Show me the code!"
-
-— Linus Torvalds
+<br>
  
  
  [![Gmail Badge](https://img.shields.io/badge/-devsunset@gmail.com-BB001B?style=flat&logo=Gmail&logoColor=white&link=mailto:devsunset@gmail.com)](mailto:devsunset@gmail.com)
