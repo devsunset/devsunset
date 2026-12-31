@@ -83,7 +83,7 @@ Currently working as a freelance developer.
 > **"Talk is cheap. Show me the code!"**  
 > <sub>— Linus Torvalds</sub>
 
-> **"Code is cheap. Show me the Idea!"**  
+> **"Code is cheap. Show me the idea!"**  
 > <sub>— devsunset</sub>
 
 <br>
